@@ -8,6 +8,12 @@ An experimental Windows x64 / Direct3D 12 compatibility-layer research project m
 
 NEXORA VI aims to improve image correctness, terrain, reflections, frame pacing and stability through small, reproducible integrations. The target is 30+ **rendered** FPS on RTX 3080 Ti, with optional AMD FSR 3 2X for displayed frames. This is a target, not a benchmark result.
 
+## Experimental milestone 0.2
+
+- BC7 texture dictionary correction, ocean height-map read-back and reflection grain correction.
+- 43 format tests passed; optimized build and 1440p DLAA/FSR startup smoke test passed.
+- [Graphics 0.2 verification and limitations](docs/fusion/GRAPHICS-0.2.md)
+
 ## Experimental milestone 0.1
 
 - AMD FSR 3 frame generation integration from upstream commit `29d8dbf`.
